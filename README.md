@@ -1,9 +1,9 @@
 # Dual-Polarized Beyond Diagonal RIS
 
-This code package is related to the paper:
+This repository contains code to reproduce the paper:
 
-M. Nerini and B. Clerckx, "[Dual-Polarized Beyond Diagonal RIS](https://ieeexplore.ieee.org/document/10908825)," IEEE Commun. Lett., 2025.
+> M. Nerini, B. Clerckx, "[Dual-polarized beyond diagonal RIS](https://ieeexplore.ieee.org/document/10908825)," IEEE Commun. Lett., 2025.
 
-## Content of Code Package
+## Code
 
-The file `main_Figi.m` reproduces Fig. *i* in the paper, for *i* = 2, 3.
+The script `main_Fign.m` reproduces Fig. *n*, for *n* = 2, 3.
